@@ -2,14 +2,14 @@
   "app": "webservicers",
   "version": "1.0.8",
   "channel": "stable",
-  "releaseDate": "2026-11-27T17:08:33.626Z",
+  "releaseDate": "2026-11-27T17:59:37.710Z",
   "minAppVersion": "1.0.0",
   "minNodeVersion": "18.0.0",
   "minUpdaterVersion": "1.0.0",
   "package": {
     "filename": "webservicers-v1.0.8.zip",
-    "sizeBytes": 9058777,
-    "sha256": "98c5713c7facac4b7598d8624a1fd68b6ec2cc64578254d21fa88e4985dbdced",
+    "sizeBytes": 9058366,
+    "sha256": "2a71593527aaa6143d94edf961041c08630e9c2447629170c5e2594d7cdc7c65",
     "format": "zip"
   },
   "migrations": {
