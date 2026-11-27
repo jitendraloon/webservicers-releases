@@ -1,0 +1,17 @@
+{
+  "app": "webservicers",
+  "latest": "1.0.1",
+  "channels": {
+    "stable": "1.0.1"
+  },
+  "versions": [
+    {
+      "version": "1.0.1",
+      "channel": "stable",
+      "releaseDate": "2026-11-27T06:23:36.422Z",
+      "sha256": "195cfd3cb1c09345b2a4e558689a17614b714010c700c8f8f5e1d49ca9a0c6ab",
+      "sizeBytes": 17747966,
+      "filename": "webservicers-v1.0.1.tar.gz"
+    }
+  ]
+}
