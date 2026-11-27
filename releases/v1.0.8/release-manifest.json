@@ -1,0 +1,32 @@
+{
+  "app": "webservicers",
+  "version": "1.0.8",
+  "channel": "stable",
+  "releaseDate": "2026-11-27T17:08:33.626Z",
+  "minAppVersion": "1.0.0",
+  "minNodeVersion": "18.0.0",
+  "minUpdaterVersion": "1.0.0",
+  "package": {
+    "filename": "webservicers-v1.0.8.zip",
+    "sizeBytes": 9058777,
+    "sha256": "98c5713c7facac4b7598d8624a1fd68b6ec2cc64578254d21fa88e4985dbdced",
+    "format": "zip"
+  },
+  "migrations": {
+    "hasMigrations": false,
+    "migrationType": "safe",
+    "targetEngines": [
+      "mysql",
+      "mariadb",
+      "sqlite"
+    ]
+  },
+  "maintenance": {
+    "requiresRestart": true,
+    "estimatedDowntimeSeconds": 5
+  },
+  "changelog": "### WebServicers v1.0.8\n- Automated update infrastructure.\n- Production stability, real-time update engine, and security hardening.",
+  "security": {
+    "isSecurityPatch": false
+  }
+}
