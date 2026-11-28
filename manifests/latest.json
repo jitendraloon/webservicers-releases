@@ -1,15 +1,15 @@
 {
   "app": "webservicers",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "channel": "stable",
-  "releaseDate": "2026-11-27T19:29:20.301Z",
+  "releaseDate": "2026-11-28T04:45:51.277Z",
   "minAppVersion": "1.0.0",
   "minNodeVersion": "18.0.0",
   "minUpdaterVersion": "1.0.0",
   "package": {
-    "filename": "webservicers-v1.0.9.zip",
-    "sizeBytes": 9774869,
-    "sha256": "8b977f596423e4c8d1a64f4471501fd31ab8bae25890d28ac42813a2c2ae35bc",
+    "filename": "webservicers-v1.0.10.zip",
+    "sizeBytes": 9795169,
+    "sha256": "488cd94c470ae93faeae8f6238791cc8e944e16e2c0085119c874fb43e39c53f",
     "format": "zip"
   },
   "migrations": {
@@ -25,7 +25,7 @@
     "requiresRestart": true,
     "estimatedDowntimeSeconds": 5
   },
-  "changelog": "### WebServicers v1.0.9\n- Automated update infrastructure.\n- Production stability, real-time update engine, and security hardening.",
+  "changelog": "### WebServicers v1.0.10\n- Automated update infrastructure.\n- Production stability, real-time update engine, and security hardening.",
   "security": {
     "isSecurityPatch": false
   }
