@@ -1,0 +1,32 @@
+{
+  "app": "webservicers",
+  "version": "1.0.14",
+  "channel": "stable",
+  "releaseDate": "2026-11-28T12:41:37.065Z",
+  "minAppVersion": "1.0.0",
+  "minNodeVersion": "18.0.0",
+  "minUpdaterVersion": "1.0.0",
+  "package": {
+    "filename": "webservicers-v1.0.14.zip",
+    "sizeBytes": 10457998,
+    "sha256": "0585232273cdb1aa484370488c384b802878432d864fd897858eb3709c0a6121",
+    "format": "zip"
+  },
+  "migrations": {
+    "hasMigrations": false,
+    "migrationType": "safe",
+    "targetEngines": [
+      "mysql",
+      "mariadb",
+      "sqlite"
+    ]
+  },
+  "maintenance": {
+    "requiresRestart": true,
+    "estimatedDowntimeSeconds": 5
+  },
+  "changelog": "### WebServicers v1.0.14\n- Streamlined Providers & APIs navigation: consolidated under SMM Panel Manager (/admin/smm/providers) and removed redundant duplicate /admin/providers.\n- Complete Product Catalog Suite: Products with full edit/manage modal, Create Product, Product Categories with edit/sort, and Product Requirements bank.\n- Full Orders Suite: Browse Orders, Custom Order Creation, Cancellation Requests queue with refund controls, Abandoned Checkout recovery with automated background nudges.\n- Dedicated Order Workspace (/admin/orders/[id] & /dashboard/orders/[id]): Interactive Project Requirements fulfillment and real-time bidirectional customer/admin order conversations.",
+  "security": {
+    "isSecurityPatch": false
+  }
+}
