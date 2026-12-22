@@ -1,0 +1,26 @@
+{
+  "frontend": {
+    "enabled": false,
+    "host": ""
+  },
+  "cart": {
+    "enabled": false,
+    "host": ""
+  },
+  "checkout": {
+    "enabled": false,
+    "host": ""
+  },
+  "portal": {
+    "enabled": false,
+    "host": ""
+  },
+  "admin": {
+    "enabled": false,
+    "host": ""
+  },
+  "pay": {
+    "enabled": false,
+    "host": ""
+  }
+}
